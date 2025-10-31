@@ -1,7 +1,7 @@
 # flutter_70
 
 A new Flutter project.
-Callback seems to be not triggered when lazy loading.
+Callback seems to be not triggered when lazy updating.
 
 ## Getting Started
 
